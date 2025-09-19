@@ -1,0 +1,223 @@
+.formContainer {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.bedSelectionSection {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.bedTypeGroup,
+.selectBedGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #252C32;
+    margin-bottom: 8px;
+}
+
+.bedTypeOptions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.bedTypeIcon {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #e5e9eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.bedTypeIcon.selected {
+    border-color: #3425ff;
+    background-color: #3425ff;
+    box-shadow: 0 0 0 2px rgba(52, 37, 255, 0.2);
+}
+
+/* Bed Icon Styling */
+.bedIconSingle, .bedIconDouble, .bedIconBunk, .bedIconDoubleBunk, .bedIconSmall {
+    position: absolute;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 2px;
+}
+
+/* Single Bed Icon */
+.bedIconSingle {
+    width: 30px;
+    height: 20px;
+    border-color: #6c757d;
+}
+.bedTypeIcon.selected .bedIconSingle {
+    border-color: #ffffff;
+}
+
+/* Two Single Beds Icon */
+.bedIconDouble {
+    width: 30px;
+    height: 20px;
+    border-color: #6c757d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bedIconDouble::before, .bedIconDouble::after {
+    content: '';
+    width: 12px;
+    height: 20px;
+    border: 2px solid #6c757d;
+    border-radius: 2px;
+}
+.bedTypeIcon.selected .bedIconDouble::before,
+.bedTypeIcon.selected .bedIconDouble::after {
+    border-color: #ffffff;
+}
+
+/* Bunk Bed Icon */
+.bedIconBunk {
+    width: 30px;
+    height: 40px;
+    border-color: #6c757d;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.bedIconBunk::before, .bedIconBunk::after {
+    content: '';
+    width: 30px;
+    height: 15px;
+    border: 2px solid #6c757d;
+    border-radius: 2px;
+}
+.bedTypeIcon.selected .bedIconBunk::before,
+.bedTypeIcon.selected .bedIconBunk::after {
+    border-color: #ffffff;
+}
+
+/* Two Bunk Beds Icon */
+.bedIconDoubleBunk {
+    width: 40px;
+    height: 40px;
+    border-color: #6c757d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bedIconDoubleBunk::before, .bedIconDoubleBunk::after {
+    content: '';
+    width: 18px;
+    height: 40px;
+    border: 2px solid #6c757d;
+    border-radius: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.bedIconDoubleBunk::before::before, .bedIconDoubleBunk::before::after,
+.bedIconDoubleBunk::after::before, .bedIconDoubleBunk::after::after {
+    content: '';
+    width: 18px;
+    height: 15px;
+    border: 2px solid #6c757d;
+    border-radius: 2px;
+}
+.bedTypeIcon.selected .bedIconDoubleBunk::before::before,
+.bedTypeIcon.selected .bedIconDoubleBunk::before::after,
+.bedTypeIcon.selected .bedIconDoubleBunk::after::before,
+.bedTypeIcon.selected .bedIconDoubleBunk::after::after {
+    border-color: #ffffff;
+}
+
+.ybIcon {
+    width: 40px;
+    height: 40px;
+    background-color: #252C32;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.selectBedOptions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.selectBedOption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid #e5e9eb;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    color: #495057;
+}
+
+.selectBedOption.selected {
+    border-color: #3425ff;
+    background-color: #e0e7ff;
+    color: #3425ff;
+    font-weight: 600;
+}
+
+.bedIconSmall {
+    width: 20px;
+    height: 15px;
+    border-color: #6c757d;
+}
+.selectBedOption.selected .bedIconSmall {
+    border-color: #3425ff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .bedSelectionSection {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .ybIcon {
+        margin-top: 15px;
+        align-self: center;
+    }
+    .bedTypeOptions, .selectBedOptions {
+        justify-content: center;
+    }
+}

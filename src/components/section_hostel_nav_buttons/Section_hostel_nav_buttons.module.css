@@ -1,0 +1,84 @@
+.navContainer {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.nav {
+    background-color: #f5f5f5;
+    border-radius: 25px;
+    padding: 4px;
+    position: relative;
+    display: inline-flex;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.navList {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    border-radius: 25px;
+}
+
+.navItem {
+    position: relative;
+}
+
+.navButton {
+    padding: 10px 24px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6c757d;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    position: relative;
+    z-index: 2;
+    min-width: 80px;
+}
+
+.navButton:hover {
+    color: #495057;
+}
+
+.navButton.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Sliding background indicator */
+.navList::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: #3425ff;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+    width: 50%;
+}
+
+/* Position the sliding indicator based on active tab */
+.navList.sectionActive::before {
+    transform: translateX(0%);
+}
+
+.navList.hostelActive::before {
+    transform: translateX(100%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navButton {
+        padding: 8px 20px;
+        font-size: 13px;
+        min-width: 70px;
+    }
+}
+  

@@ -1,0 +1,105 @@
+figure {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.header_text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #252C32;
+    margin: 0;
+}
+
+.availabilityContent {
+    padding: 0;
+}
+
+.totalBedsSection {
+    margin-bottom: 20px;
+}
+
+.totalBedsBox {
+    background-color: #D4E1FF;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+    border: 1px solid #3425FF;
+}
+
+.totalBedsBox figure {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.totalBedsIcon {
+    width: 21px;
+    height: 17px;
+}
+
+.totalBedsText {
+    display: flex;
+    flex-direction: column;
+}
+
+.totalBedsLabel {
+    font-size: 11px;
+    font-weight: 600;
+    color: #777777;
+    margin-bottom: 2px;
+}
+
+.totalBedsCount {
+    font-size: 15px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.bedTypesSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.bedTypeRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bedTypeIcon {
+    width: 20px;
+    height: 20px;
+}
+
+.bedTypeDot {
+    width: 8px;
+    height: 8px;
+    background-color: #2A5FFF;
+    border-radius: 50%;
+}
+
+.bedTypeCount {
+    font-size: 14px;
+    color: #252C32;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .bedTypeRow {
+        gap: 8px;
+    }
+    
+    .totalBedsBox {
+        padding: 12px;
+    }
+}
+

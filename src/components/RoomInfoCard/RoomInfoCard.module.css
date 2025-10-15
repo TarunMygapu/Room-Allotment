@@ -1,0 +1,52 @@
+.room_info_card_container {
+    width: 92%;
+    max-width: 900px;
+    padding: 24px;
+   
+border: 2px solid #B19B00;
+background: #FFFDEF;
+    
+}
+
+.red_variant {
+    border: 2px solid #B10000;
+    background: #FFEFEF;
+    
+}
+
+.room_info_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.room_info_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+.room_info_text {
+    display: flex;
+    flex-direction: column;
+}
+
+.room_info_label {
+   color: #777;
+font-size: 12px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+
+}
+
+.room_info_value {
+   color: #000;
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+
+}

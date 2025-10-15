@@ -1,0 +1,47 @@
+.container {
+    padding: 10px;
+    background-color: #ffffff;
+  
+}
+
+.accordionContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.header {
+    margin-bottom: 20px;
+    /* padding: 5px 0; */
+}
+
+figure {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+
+.header_text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #252C32;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .header {
+        margin-bottom: 16px;
+        padding: 12px 0;
+    }
+    
+    /* .header_text {
+        font-size: 2px;
+    } */
+}

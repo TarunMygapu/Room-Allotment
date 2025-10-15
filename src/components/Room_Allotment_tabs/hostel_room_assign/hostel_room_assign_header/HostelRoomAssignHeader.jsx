@@ -3,7 +3,7 @@ import styles from './hostelRoomAssignHeader.module.css';
 import LogoIcon from '../../../../assets/hostel_room_allotment/LogoIcon.svg';
 import HistoryButton from '../../../../widgets/historybutton/HistoryButton';
 
-const HostelRoomAssignHeader = () => {
+const HostelRoomAssignHeader = ({ title = "Hostel Room Assign" }) => {
     return (
         <div className={styles.header}>
             <div className={styles.leftSection}>
@@ -17,7 +17,7 @@ const HostelRoomAssignHeader = () => {
                     </figure>
                 </div>
                 <div className={styles.titleSection}>
-                    <h1 className={styles.title}>Hostel Room Assign</h1>
+                    <h1 className={styles.title}>{title}</h1>
                     <p className={styles.subtitle}>Get All The Analytics And Growth Rate Of Applications</p>
                 </div>
             </div>

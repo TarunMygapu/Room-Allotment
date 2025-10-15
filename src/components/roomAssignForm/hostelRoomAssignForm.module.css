@@ -1,0 +1,157 @@
+.formContainer {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.bedSelectionSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+
+.bedTypeGroup,
+.selectBedGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #252C32;
+    margin-bottom: 8px;
+}
+
+.bedTypeOptions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.bedTypeIcon {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #e5e9eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.bedTypeIcon.selected {
+    border-color: #3425ff;
+    background-color: #3425ff;
+    box-shadow: 0 0 0 2px rgba(52, 37, 255, 0.2);
+}
+
+/* Double bed icon specific styling */
+.doubleBed .bedIcon {
+    width: 32px;
+    height: 16px;
+}
+
+/* Bunk bed icon specific styling */
+.bunkBed .bedIcon {
+    width: 15.51099967956543px;
+    height: 28.91400146484375px;
+}
+
+/* Double bunk bed icon specific styling */
+.doubleBunkBed .bedIcon {
+    width: 36px;
+    height: 29px;
+}
+/* SVG Bed Icon Styling */
+.bedIcon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    transition: all 0.2s ease;
+}
+
+.bedTypeIcon.selected .bedIcon {
+    filter: brightness(0) invert(1); /* Makes SVG white when selected */
+}
+
+.bedIconSmall {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    transition: all 0.2s ease;
+}
+
+.selectBedOption.selected .bedIconSmall {
+    filter: brightness(0) saturate(100%) invert(27%) sepia(96%) saturate(7500%) hue-rotate(247deg) brightness(100%) contrast(100%); /* Makes SVG blue when selected */
+}
+
+
+.selectBedOptions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+/* For double bunk bed - 4 buttons in 2x2 grid */
+.selectBedOptions:has(.selectBedOption:nth-child(4)) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.selectBedOption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid #e5e9eb;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    color: #495057;
+}
+
+.selectBedOption.selected {
+    border-color: #3425ff;
+    background-color: #e0e7ff;
+    color: #3425ff;
+    font-weight: 600;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .bedSelectionSection {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .bedTypeOptions, .selectBedOptions {
+        justify-content: center;
+    }
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 20px;
+}

@@ -1,0 +1,56 @@
+.connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  position: relative;
+}
+
+.topTriangle {
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 12px solid #B19B00;
+  margin-bottom: -1px;
+}
+
+.dashedLine {
+  width: 2px;
+  height: 60px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #B19B00 0px,
+    #B19B00 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  position: relative;
+}
+
+.dashedLine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    #3425FF 0px,
+    #3425FF 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  mask: linear-gradient(180deg, #B19B00 0%, #3425FF 100%);
+  -webkit-mask: linear-gradient(180deg, #B19B00 0%, #3425FF 100%);
+}
+
+.bottomTriangle {
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 12px solid #3425FF;
+  margin-top: -1px;
+}
